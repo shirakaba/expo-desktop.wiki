@@ -18,7 +18,7 @@ The **minor version of React Native** to align on (the React Native macOS and Re
 
 The **display name** for your app. More specifically, the value for `rootProject.name` in [settings.gradle](https://developer.android.com/build#groovy).
 
-**Examples**: `My Application`, `私のアプリ`
+**Examples**: `"My Application"`, `"私のアプリ"`
 
 > [!TIP]
 > - Must not contain any of the following characters: `/` `\` `:` `<` `>` `"` `?` `*` or `|`.
@@ -33,7 +33,7 @@ The **display name** for your app. More specifically, the value for `rootProject
 
 The **unique ID** for your app. More specifically, the value for the [PRODUCT_BUNDLE_IDENTIFIER](https://developer.apple.com/documentation/Xcode/build-settings-reference#Product-Bundle-Identifier) Xcode build variable, used to fill in the [CFBundleIdentifier](https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundleidentifier) [Info.plist](https://developer.apple.com/documentation/bundleresources/information-property-list) key.
 
-**Examples**: `com.example.my-app`
+**Examples**: `"com.example.my-app"`
 
 > [!TIP]
 > - Must contain only alphanumeric characters (A–Z, a–z, and 0–9), hyphens (-),
@@ -47,7 +47,7 @@ The **unique ID** for your app. More specifically, the value for the [PRODUCT_BU
 
 The **unique ID** for your app. More specifically, the value for the [PRODUCT_BUNDLE_IDENTIFIER](https://developer.apple.com/documentation/Xcode/build-settings-reference#Product-Bundle-Identifier) Xcode build variable, used to fill in the [CFBundleIdentifier](https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundleidentifier) [Info.plist](https://developer.apple.com/documentation/bundleresources/information-property-list) key.
 
-**Examples**: `com.example.my-app`
+**Examples**: `"com.example.my-app"`
 
 > [!TIP]
 > - Must contain only alphanumeric characters (A–Z, a–z, and 0–9), hyphens (-),
@@ -75,6 +75,8 @@ The **namespace** to use for both WinRT and C++ purposes (e.g. in `App.idl` and 
 ## `windows.display_name`
 
 The **display name** for your app. More specifically, the `Properties.DisplayName` value (and `uap:VisualElements` `DisplayName` value, if applicable) in the `Package.appxmanifest`.
+
+**Examples**: `"My Application"`, `"私のアプリ"`
 
 > [!TIP]
 > - For localised display names, a string beginning with "ms-resource:", followed by 1-256 of any character.
