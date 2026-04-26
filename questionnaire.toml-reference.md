@@ -123,7 +123,9 @@ The **namespace** to use for both WinRT and C++ purposes (e.g. in `App.idl` and 
 
 ## `windows.project_name`
 
-The `ProjectName` value in the `example.vcxproj` file.
+A filesafe name to use, for example, for the `.vcxproj` file. Also used in config files (e.g. as the `ProjectName` value in the `.vcxproj` file).
+
+**Example**: `"MyApp123"
 
 > [!TIP]
 > This must be [alphanumeric](https://github.com/microsoft/react-native-windows/blob/ea0dd896aa971eae765c50c0f6963e5cefba2237/packages/%40react-native-windows/cli/src/utils/nameHelpers.ts#L14).
@@ -141,20 +143,3 @@ The **display name** for your app. More specifically, the `Properties.DisplayNam
 > - You should also avoid using the pipe (`|`) character or the substring "all", as these are both disallowed by the Windows firewall.
 > 
 > _Source: [AppxManifestTypes.xsd](https://github.com/microsoft/msix-packaging/blob/efeb9dad695a200c2beaddcba54a52c8320bd135/resources/AppxPackaging/Manifest/Schema/2015/AppxManifestTypes.xsd#L49-L57) and the UAP manifest [schema](https://learn.microsoft.com/en-us/uwp/schemas/appxpackage/uapmanifestschema/element-displayname)._
-
-## `windows.publisher_display_name`
-
-The `Properties.PublisherDisplayName` value in the `Package.appxmanifest`.
-
-> [!TIP]
-> Follows the same validation rules as `windows.display_name`, documented above.
-
-## `windows.root_namespace`
-
-The `RootNamespace` value in the `example.vcxproj` file.
-
-_TODO: Check if this should be shared with `namespace` for simplicity_
-
-## `windows.entry_point_project_unique_name`
-
-The `EntryPointProjectUniqueName` value in the `example.Package.wapproj` file.
