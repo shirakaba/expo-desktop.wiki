@@ -1,3 +1,13 @@
+# Base-level properties
+
+## `expoot_schema_version`
+
+The version of the `questionnaire.toml` schema. So far, always `1`.
+
+## `react_native_version`
+
+The minor version of React Native to align on (the React Native macOS and React Native Windows teams recommend to use a common version to avoid issues with things like an incompatible version of Metro getting picked up by your CLI when building).
+
 # `android`
 
 ## `android.root_project_name`
