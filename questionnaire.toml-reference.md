@@ -60,7 +60,7 @@ The **unique ID** for your app. More specifically, the value for the [PRODUCT_BU
 **Examples**: `"com.example.my-app"`
 
 > [!TIP]
-> - Must contain only alphanumeric characters (A–Z, a–z, and 0–9), hyphens (-), and periods (.).
+> - Must contain only alphanumeric characters (`A–Z`, `a–z`, and `0–9`), hyphens (`-`), and periods (`.`).
 > - Must match `macos.bundle_identifier` if you intend to publish to the same App Store product page.
 > 
 > _Source: Apple's [CFBundleIdentifier](https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundleidentifier) docs._
@@ -84,7 +84,7 @@ The **unique ID** for your app. More specifically, the value for the [PRODUCT_BU
 **Example**: `"com.example.my-app"`
 
 > [!TIP]
-> - Must contain only alphanumeric characters (A–Z, a–z, and 0–9), hyphens (-), and periods (.).
+> - Must contain only alphanumeric characters (`A–Z`, `a–z`, and `0–9`), hyphens (`-`), and periods (`.`).
 > - Must match `ios.bundle_identifier` if you intend to publish to the same App Store product page.
 > 
 > _Source: Apple's [CFBundleIdentifier](https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundleidentifier) docs._
