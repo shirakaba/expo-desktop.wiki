@@ -2,7 +2,7 @@
 
 # `android` > `root_project_name`
 
-The value for `rootProject.name` in `settings.gradle`.
+The value for `rootProject` > `name` in `settings.gradle`.
 
 ## Validation
 
