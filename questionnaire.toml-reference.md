@@ -107,7 +107,15 @@ The **namespace** to use for both WinRT and C++ purposes (e.g. in `App.idl` and 
 **Examples:** `com.example.myapp` (this is [converted](https://github.com/microsoft/react-native-windows/blob/ea0dd896aa971eae765c50c0f6963e5cefba2237/vnext/templates/cpp-app/template.config.js#L29-L42) to `com::example::myapp` for C++).
 
 > [!TIP]
-> This should be alphanumeric, separated by dots. Hyphens and underscores are not accepted by the React Native Windows CLI.
+> This must be [dot-separated alphanumeric](https://github.com/microsoft/react-native-windows/blob/ea0dd896aa971eae765c50c0f6963e5cefba2237/packages/%40react-native-windows/cli/src/utils/nameHelpers.ts#L28).
+
+
+## `windows.project_name`
+
+The `ProjectName` value in the `example.vcxproj` file.
+
+> [!TIP]
+> This must be [alphanumeric](https://github.com/microsoft/react-native-windows/blob/ea0dd896aa971eae765c50c0f6963e5cefba2237/packages/%40react-native-windows/cli/src/utils/nameHelpers.ts#L14).
 
 
 ## `windows.display_name`
@@ -128,12 +136,6 @@ The `Properties.PublisherDisplayName` value in the `Package.appxmanifest`.
 
 > [!TIP]
 > Follows the same validation rules as `windows.display_name`, documented above.
-
-## `windows.project_name`
-
-The `ProjectName` value in the `example.vcxproj` file.
-
-_TODO: Check if this should be shared with `namespace` for simplicity_
 
 ## `windows.root_namespace`
 
