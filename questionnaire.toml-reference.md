@@ -34,9 +34,9 @@ The **application id** for your Android app on the Play Store. More specifically
 **Examples**: `"com.example.my_app"`
 
 > [!TIP]
-> - It must have at least two segments (one or more dots).
+> - Must have at least two segments (one or more dots).
 > - Each segment must start with a letter.
-> - All characters must be alphanumeric or an underscore [a-zA-Z0-9_].
+> - All characters must be alphanumeric or an underscore `[a-zA-Z0-9_]`.
 > 
 > _Source: The Android [application ID](https://developer.android.com/build/configure-app-module#set-application-id) docs._
 
@@ -60,8 +60,8 @@ The **unique ID** for your app. More specifically, the value for the [PRODUCT_BU
 **Examples**: `"com.example.my-app"`
 
 > [!TIP]
-> - Must contain only alphanumeric characters (A–Z, a–z, and 0–9), hyphens (-),
-  and periods (.).
+> Must contain only alphanumeric characters (A–Z, a–z, and 0–9), hyphens (-), and periods (.).
+> 
 > _Source: Apple's [CFBundleIdentifier](https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundleidentifier) docs._
 
 ## `ios.bundle_display_name`
@@ -83,8 +83,8 @@ The **unique ID** for your app. More specifically, the value for the [PRODUCT_BU
 **Examples**: `"com.example.my-app"`
 
 > [!TIP]
-> - Must contain only alphanumeric characters (A–Z, a–z, and 0–9), hyphens (-),
-  and periods (.).
+> Must contain only alphanumeric characters (A–Z, a–z, and 0–9), hyphens (-), and periods (.).
+> 
 > _Source: Apple's [CFBundleIdentifier](https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundleidentifier) docs._
 
 ## `macos.bundle_display_name`
@@ -104,14 +104,11 @@ The **namespace** to use for both WinRT and C++ purposes (e.g. in `App.idl` and 
 
 > [!TIP]
 > - WinRT namespace:
->   - First character: A Unicode 3.0 letter (Lu, Ll, Lt, Lm, Lo, Nl) or
->     underscore _ (U+005F)
->   - Subsequent characters: Any of the above, plus decimal digits (Nd),
->   connecting characters (Pc, e.g. _), combining characters (Mn/Mc, e.g. accent
->   marks), or the two formatting characters U+200C/U+200D.
+>   - First character: A Unicode 3.0 letter (Lu, Ll, Lt, Lm, Lo, Nl) or underscore `_`
+>   - Subsequent characters: Any of the above, plus decimal digits (Nd), connecting characters (Pc, e.g. `_`), combining characters (Mn/Mc, e.g. accent marks), or the two formatting characters `U+200C`/`U+200D`.
 > - C++ namespace:
->   - First character: A–Z, a–z, _
->   - Subsequent characters: A–Z, a–z, 0–9, _
+>   - First character: `A–Z` `a–z` `_`
+>   - Subsequent characters: `A–Z` `a–z` `0–9` `_`
 
 
 ## `windows.display_name`
