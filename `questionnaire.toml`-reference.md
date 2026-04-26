@@ -1,4 +1,4 @@
-
+# `android`
 
 ## `android.root_project_name`
 
@@ -13,6 +13,8 @@ The **display name** for your app. More specifically, the value for `rootProject
 > 
 > _Source: Gradle's [NameValidator.java](https://github.com/gradle/gradle/blob/master/subprojects/core/src/main/java/org/gradle/util/internal/NameValidator.java) implementation._
 
+# `ios`
+
 ## `ios.bundle_identifier`
 
 The **unique ID** for your app. More specifically, the value for the [PRODUCT_BUNDLE_IDENTIFIER](https://developer.apple.com/documentation/Xcode/build-settings-reference#Product-Bundle-Identifier) Xcode build variable, used to fill in the [CFBundleIdentifier](https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundleidentifier) [Info.plist](https://developer.apple.com/documentation/bundleresources/information-property-list) key.
@@ -23,6 +25,8 @@ The **unique ID** for your app. More specifically, the value for the [PRODUCT_BU
 > - Must contain only alphanumeric characters (A–Z, a–z, and 0–9), hyphens (-),
   and periods (.).
 > _Source: Apple's [CFBundleIdentifier](https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundleidentifier) docs._
+
+# `macos`
 
 
 ## `macos.bundle_identifier`
@@ -35,6 +39,8 @@ The **unique ID** for your app. More specifically, the value for the [PRODUCT_BU
 > - Must contain only alphanumeric characters (A–Z, a–z, and 0–9), hyphens (-),
   and periods (.).
 > _Source: Apple's [CFBundleIdentifier](https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundleidentifier) docs._
+
+# `windows`
 
 ## `windows.namespace`
 
@@ -68,3 +74,19 @@ The `Properties.PublisherDisplayName` value in the `Package.appxmanifest`.
 
 > [!TIP]
 > Follows the same validation rules as `windows.display_name`, documented above.
+
+## `windows.project_name`
+
+The `ProjectName` value in the `example.vcxproj` file.
+
+_TODO: Check if this should be shared with `namespace` for simplicity_
+
+## `windows.root_namespace`
+
+The `RootNamespace` value in the `example.vcxproj` file.
+
+_TODO: Check if this should be shared with `namespace` for simplicity_
+
+## `windows.entry_point_project_unique_name`
+
+The `EntryPointProjectUniqueName` value in the `example.Package.wapproj` file.
