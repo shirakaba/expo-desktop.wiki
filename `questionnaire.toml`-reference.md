@@ -1,10 +1,12 @@
 
 
-# `android` > `root_project_name`
+# `android.root_project_name`
 
-The value for `rootProject` > `name` in `settings.gradle`.
+The value for `rootProject.name` in [settings.gradle](https://developer.android.com/build#groovy).
 
-## Validation
+**Example**: `My Application`
+
+## Allowed characters
 
 Based on Gradle's [NameValidator.java](https://github.com/gradle/gradle/blob/master/subprojects/core/src/main/java/org/gradle/util/internal/NameValidator.java) implementation:
 
