@@ -12,6 +12,15 @@ The **minor version of React Native** to align on (the React Native macOS and Re
 
 **Example**: `"0.81"`
 
+## `project_name`
+
+A safe name, broadly used for naming files.
+
+> [!TIP]
+> - Must be alphanumeric.
+> 
+> _Sources: The React Native Windows CLI [enforces](https://github.com/microsoft/react-native-windows/blob/ea0dd896aa971eae765c50c0f6963e5cefba2237/packages/%40react-native-windows/cli/src/utils/nameHelpers.ts#L14) this for Windows; the Expo CLI [sanitises](https://github.com/expo/expo/blob/f8aecfa9599a44bf39308147ecc012001a8a3eac/packages/%40expo/config-plugins/src/ios/utils/Xcodeproj.ts#L65-L70) as such for iOS, etc._
+
 # `android`
 
 ## `android.root_project_name`
