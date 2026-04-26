@@ -27,6 +27,20 @@ The **display name** for your app. More specifically, the value for `rootProject
 > 
 > _Source: Gradle's [NameValidator.java](https://github.com/gradle/gradle/blob/master/subprojects/core/src/main/java/org/gradle/util/internal/NameValidator.java) implementation._
 
+
+## `android.application_id`
+
+The **application id** for your app. More specifically, the value for [android.defaultConfig.applicationId](https://developer.android.com/build/configure-app-module#set-application-id) in [app/build.gradle](https://developer.android.com/build/configure-app-module).
+
+**Examples**: `"com.example.my-app"`
+
+> [!TIP]
+> - It must have at least two segments (one or more dots).
+> - Each segment must start with a letter.
+> - All characters must be alphanumeric or an underscore [a-zA-Z0-9_].
+> 
+> _Source: The Android [application ID](https://developer.android.com/build/configure-app-module#set-application-id) docs._
+
 # `ios`
 
 ## `ios.bundle_identifier`
