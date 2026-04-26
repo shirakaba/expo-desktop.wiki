@@ -27,12 +27,11 @@ The **display name** for your app. More specifically, the value for `rootProject
 > 
 > _Source: Gradle's [NameValidator.java](https://github.com/gradle/gradle/blob/master/subprojects/core/src/main/java/org/gradle/util/internal/NameValidator.java) implementation._
 
-
 ## `android.application_id`
 
-The **application id** for your app. More specifically, the value for [android.defaultConfig.applicationId](https://developer.android.com/build/configure-app-module#set-application-id) in [app/build.gradle](https://developer.android.com/build/configure-app-module).
+The **application id** for your Android app on the Play Store. More specifically, the value for [android.defaultConfig.applicationId](https://developer.android.com/build/configure-app-module#set-application-id) in [app/build.gradle](https://developer.android.com/build/configure-app-module). Conventionally, this is [recommended](https://developer.android.com/build/configure-app-module#set-application-id) to be kept the same as the package namespace (see `android.namespace`).
 
-**Examples**: `"com.example.my-app"`
+**Examples**: `"com.example.my_app"`
 
 > [!TIP]
 > - It must have at least two segments (one or more dots).
@@ -40,6 +39,17 @@ The **application id** for your app. More specifically, the value for [android.d
 > - All characters must be alphanumeric or an underscore [a-zA-Z0-9_].
 > 
 > _Source: The Android [application ID](https://developer.android.com/build/configure-app-module#set-application-id) docs._
+
+
+## `android.namespace`
+
+The **package namespace** for your app. More specifically, the value for [android.namespace](https://developer.android.com/build/configure-app-module#change_the_package_name) in [app/build.gradle](https://developer.android.com/build/configure-app-module). Conventionally, this is [recommended](https://developer.android.com/build/configure-app-module#set-application-id) to be kept the same as the application ID (see `android.application_id`).
+
+**Examples**: `"com.example.my_app"`
+
+> [!TIP]
+> Same validation rules as `android.application_id` above.
+
 
 # `ios`
 
