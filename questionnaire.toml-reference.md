@@ -104,6 +104,11 @@ The **display name** for your app. More specifically, the value used to fill in 
 
 The **namespace** to use for both WinRT and C++ purposes (e.g. in `App.idl` and `App.h`).
 
+**Examples:**
+
+- WinRT: `com.example.my-app` or `com.example.my_app`
+- C++: `com::example::my_app`
+
 > [!TIP]
 > - WinRT namespace:
 >   - First character: A Unicode 3.0 letter (Lu, Ll, Lt, Lm, Lo, Nl) or underscore `_`
@@ -111,6 +116,7 @@ The **namespace** to use for both WinRT and C++ purposes (e.g. in `App.idl` and 
 > - C++ namespace:
 >   - First character: `A–Z` `a–z` `_`
 >   - Subsequent characters: `A–Z` `a–z` `0–9` `_`
+> _Source: Need to confirm the above, but the `.` vs. `::` distinction is clear from the React Native Windows [init-windows](https://github.com/microsoft/react-native-windows/blob/ea0dd896aa971eae765c50c0f6963e5cefba2237/vnext/templates/cpp-app/template.config.js#L29-L42) docs._
 
 
 ## `windows.display_name`
