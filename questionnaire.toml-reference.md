@@ -69,7 +69,7 @@ The **unique ID** for your app. More specifically, the value for the [PRODUCT_BU
 
 The **display name** for your app. More specifically, the value used to fill in the [CFBundleDisplayName](https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundledisplayname) [Info.plist](https://developer.apple.com/documentation/bundleresources/information-property-list) key.
 
-**Examples**: `"My Application"`
+**Examples**: `"My Application"`, `"俺のアプリ"`
 
 > [!TIP]
 > It is undocumented which characters are valid for this property.
