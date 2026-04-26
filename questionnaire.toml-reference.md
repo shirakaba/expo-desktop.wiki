@@ -138,7 +138,8 @@ The **display name** for your app. More specifically, the `Properties.DisplayNam
 > [!TIP]
 > - For localised display names, a string beginning with "ms-resource:", followed by 1-256 of any character.
 > - For non-localised display names, a string between 1-256 characters that has no leading nor trailing whitespace.
-> - You should also avoid using the pipe (|) character or the substring "all", as these are both disallowed by the Windows firewall.
+> - You should also avoid using the pipe (`|`) character or the substring "all", as these are both disallowed by the Windows firewall.
+> 
 > _Source: [AppxManifestTypes.xsd](https://github.com/microsoft/msix-packaging/blob/efeb9dad695a200c2beaddcba54a52c8320bd135/resources/AppxPackaging/Manifest/Schema/2015/AppxManifestTypes.xsd#L49-L57) and the UAP manifest [schema](https://learn.microsoft.com/en-us/uwp/schemas/appxpackage/uapmanifestschema/element-displayname)._
 
 ## `windows.publisher_display_name`
