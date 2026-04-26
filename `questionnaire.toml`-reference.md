@@ -2,9 +2,9 @@
 
 # `android.root_project_name`
 
-The value for `rootProject.name` in [settings.gradle](https://developer.android.com/build#groovy).
+The **display name** for your app. More specifically, the value for `rootProject.name` in [settings.gradle](https://developer.android.com/build#groovy).
 
-**Example**: `My Application`
+**Examples**: `My Application`, `私のアプリ`
 
 ## Allowed characters
 
