@@ -54,6 +54,15 @@ The **unique ID** for your app. More specifically, the value for the [PRODUCT_BU
   and periods (.).
 > _Source: Apple's [CFBundleIdentifier](https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundleidentifier) docs._
 
+## `ios.bundle_display_name`
+
+The **display name** for your app. More specifically, the value used to fill in the [CFBundleDisplayName](https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundledisplayname) [Info.plist](https://developer.apple.com/documentation/bundleresources/information-property-list) key.
+
+**Examples**: `"My Application"`
+
+> [!TIP]
+> It is undocumented which characters are valid for this property.
+
 # `macos`
 
 
@@ -67,6 +76,15 @@ The **unique ID** for your app. More specifically, the value for the [PRODUCT_BU
 > - Must contain only alphanumeric characters (A–Z, a–z, and 0–9), hyphens (-),
   and periods (.).
 > _Source: Apple's [CFBundleIdentifier](https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundleidentifier) docs._
+
+## `macos.bundle_display_name`
+
+The **display name** for your app. More specifically, the value used to fill in the [CFBundleDisplayName](https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundledisplayname) [Info.plist](https://developer.apple.com/documentation/bundleresources/information-property-list) key.
+
+**Examples**: `"My Application"`
+
+> [!TIP]
+> It is undocumented which characters are valid for this property.
 
 # `windows`
 
