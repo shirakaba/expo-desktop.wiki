@@ -22,4 +22,49 @@ The **unique ID** for your app. More specifically, the value for the [PRODUCT_BU
 > [!TIP]
 > - Must contain only alphanumeric characters (A–Z, a–z, and 0–9), hyphens (-),
   and periods (.).
-> - Source: Apple's [CFBundleIdentifier](https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundleidentifier) docs.
+> _Source: Apple's [CFBundleIdentifier](https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundleidentifier) docs._
+
+
+## `macos.bundle_identifier`
+
+The **unique ID** for your app. More specifically, the value for the [PRODUCT_BUNDLE_IDENTIFIER](https://developer.apple.com/documentation/Xcode/build-settings-reference#Product-Bundle-Identifier) Xcode build variable, used to fill in the [CFBundleIdentifier](https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundleidentifier) [Info.plist](https://developer.apple.com/documentation/bundleresources/information-property-list) key.
+
+**Examples**: `com.example.my-app`
+
+> [!TIP]
+> - Must contain only alphanumeric characters (A–Z, a–z, and 0–9), hyphens (-),
+  and periods (.).
+> _Source: Apple's [CFBundleIdentifier](https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundleidentifier) docs._
+
+## `windows.namespace`
+
+The **namespace** to use for both WinRT and C++ purposes (e.g. in `App.idl` and `App.h`).
+
+> [!TIP]
+> - WinRT namespace:
+>   - First character: A Unicode 3.0 letter (Lu, Ll, Lt, Lm, Lo, Nl) or
+>     underscore _ (U+005F)
+>   - Subsequent characters: Any of the above, plus decimal digits (Nd),
+>   connecting characters (Pc, e.g. _), combining characters (Mn/Mc, e.g. accent
+>   marks), or the two formatting characters U+200C/U+200D.
+> - C++ namespace:
+>   - First character: A–Z, a–z, _
+>   - Subsequent characters: A–Z, a–z, 0–9, _
+
+
+## `windows.display_name`
+
+The **display name** for your app. More specifically, the `Properties.DisplayName` value (and `uap:VisualElements` `DisplayName` value, if applicable) in the `Package.appxmanifest`.
+
+> [!TIP]
+> - For localised display names, a string beginning with "ms-resource:", followed by 1-256 of any character.
+> - For non-localised display names, a string between 1-256 characters that has no leading nor trailing whitespace.
+> - You should also avoid using the pipe (|) character or the substring "all", as these are both disallowed by the Windows firewall.
+> _Source: [AppxManifestTypes.xsd](https://github.com/microsoft/msix-packaging/blob/efeb9dad695a200c2beaddcba54a52c8320bd135/resources/AppxPackaging/Manifest/Schema/2015/AppxManifestTypes.xsd#L49-L57) and the UAP manifest [schema](https://learn.microsoft.com/en-us/uwp/schemas/appxpackage/uapmanifestschema/element-displayname)._
+
+## `windows.publisher_display_name`
+
+The `Properties.PublisherDisplayName` value in the `Package.appxmanifest`.
+
+> [!TIP]
+> Follows the same validation rules as `windows.display_name`, documented above.
