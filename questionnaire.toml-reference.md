@@ -14,7 +14,9 @@ The **minor version of React Native** to align on (the React Native macOS and Re
 
 ## `project_name`
 
-A safe name, broadly used for naming files.
+A filesafe name, broadly used for naming files.
+
+**Example**: `"MyApp123"`
 
 > [!TIP]
 > - Must be alphanumeric.
